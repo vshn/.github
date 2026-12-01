@@ -25,6 +25,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## Blog
 
 <!-- GENERAL:START -->
+- [„Wir betreiben das für dich“ kann zwei verschiedene Dinge heissen](https://www.vshn.ch/blog/wir-betreiben-das-fuer-dich-kann-zwei-verschiedene-dinge-heissen/)
 - [Deine Cloud-Migration steckt nicht wegen der Cloud fest](https://www.vshn.ch/blog/deine-cloud-migration-steckt-nicht-wegen-der-cloud-fest/)
 - [DINAcon 2026 Recap: Zwei VSHNeer-Talks und der Launch von OpenSovereign](https://www.vshn.ch/blog/dinacon-2026-recap-zwei-vshneer-talks-und-der-launch-von-opensovereign/)
 - [Neue Allianz für digitale Unabhängigkeit: Fünf Schweizer IT-Unternehmen gründen OpenSovereign](https://www.vshn.ch/blog/neue-allianz-fuer-digitale-unabhaengigkeit-fuenf-schweizer-it-unternehmen-gruenden-opensovereign/)
@@ -32,7 +33,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Wenn das Gratis-Angebot endet, sind auch deine Daten weg](https://www.vshn.ch/blog/wenn-das-gratis-angebot-endet-sind-auch-deine-daten-weg/)
 - [VSHN an der TalosCon 2026: Warum wir noch einmal von vorne angefangen haben](https://www.vshn.ch/blog/vshn-an-der-taloscon-2026-warum-wir-noch-einmal-von-vorne-angefangen-haben/)
 - [Acht Entwickler, acht Einstellungen: wer bei GitHub über das KI-Training entscheidet](https://www.vshn.ch/blog/acht-entwickler-acht-einstellungen-wer-bei-github-ueber-das-ki-training-entscheidet/)
-- [Ein Tag mit Open-Source-Legenden: Technical Roadshow MariaDB &amp; VSHN mit Michael “Monty” Widenius &amp; Anders Karlsson](https://www.vshn.ch/blog/ein-tag-mit-open-source-legenden-technical-roadshow-mariadb-vshn-mit-michael-monty-widenius-anders-karlsson/)
 <!-- GENERAL:END -->
 
 ## Social Media

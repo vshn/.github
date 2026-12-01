@@ -42,6 +42,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## VSHN.tv
 
 <!-- VIDEOS:START -->
+- [99% accuracy, then it broke](https://www.youtube.com/shorts/fTfgMqXOA44)
 - [Restoring a deleted ConfigMap with kubectl quanty history](https://www.youtube.com/shorts/zD9CoUdXkRc)
 - [Dependent teams ask for permission. Sovereign teams ship](https://www.youtube.com/shorts/A4Si1tFlAIE)
 - [What if Broadcom buys your tool](https://www.youtube.com/shorts/YLIBvpGne68)
@@ -49,7 +50,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Millions on AI infrastructure, 25% utilization](https://www.youtube.com/shorts/S5qQRPTBLy4)
 - [An agent found a way around its guardrail](https://www.youtube.com/shorts/fL6FoPjt72U)
 - [Why is my database taking five minutes? Crossplane and state](https://www.youtube.com/shorts/pvzbkCXaFDM)
-- [&quot;Helmetica: GitOps Alchemy for a self-service world&quot; by Sebastian Widmer, VSHN](https://www.youtube.com/watch?v=KxY40hEzFwE)
 <!-- VIDEOS:END -->
 
 Subscribe to our [<img alt="YouTube" align="left" src="https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://vshn.tv) channel!

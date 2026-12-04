@@ -42,6 +42,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## VSHN.tv
 
 <!-- VIDEOS:START -->
+- [Deleting a production database, safely](https://www.youtube.com/shorts/99LAc63Wgn4)
 - [Half a year to find out it was the wrong charger](https://www.youtube.com/shorts/Dm83GwoRQQs)
 - [99% accuracy, then it broke](https://www.youtube.com/shorts/fTfgMqXOA44)
 - [Restoring a deleted ConfigMap with kubectl quanty history](https://www.youtube.com/shorts/zD9CoUdXkRc)
@@ -49,7 +50,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [What if Broadcom buys your tool](https://www.youtube.com/shorts/YLIBvpGne68)
 - [Won&#39;t a platform API shrink to the least common denominator?](https://www.youtube.com/shorts/R1fQDE7Di5Q)
 - [Millions on AI infrastructure, 25% utilization](https://www.youtube.com/shorts/S5qQRPTBLy4)
-- [An agent found a way around its guardrail](https://www.youtube.com/shorts/fL6FoPjt72U)
 <!-- VIDEOS:END -->
 
 Subscribe to our [<img alt="YouTube" align="left" src="https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://vshn.tv) channel!

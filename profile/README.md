@@ -25,6 +25,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## Blog
 
 <!-- GENERAL:START -->
+- [Warum deine interne Entwicklerplattform immer wieder scheitert](https://www.vshn.ch/blog/warum-deine-interne-entwicklerplattform-immer-wieder-scheitert/)
 - [„Wir betreiben das für dich“ kann zwei verschiedene Dinge heissen](https://www.vshn.ch/blog/wir-betreiben-das-fuer-dich-kann-zwei-verschiedene-dinge-heissen/)
 - [Deine Cloud-Migration steckt nicht wegen der Cloud fest](https://www.vshn.ch/blog/deine-cloud-migration-steckt-nicht-wegen-der-cloud-fest/)
 - [DINAcon 2026 Recap: Zwei VSHNeer-Talks und der Launch von OpenSovereign](https://www.vshn.ch/blog/dinacon-2026-recap-zwei-vshneer-talks-und-der-launch-von-opensovereign/)
@@ -32,7 +33,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Der wfx-Secret-Stealer in CI: wie er funktioniert, wie du deine Repos prüfst und wie er beim nächsten Mal scheitert](https://www.vshn.ch/blog/der-wfx-secret-stealer-in-ci-wie-er-funktioniert-wie-du-deine-repos-pruefst-und-wie-er-beim-naechsten-mal-scheitert/)
 - [Wenn das Gratis-Angebot endet, sind auch deine Daten weg](https://www.vshn.ch/blog/wenn-das-gratis-angebot-endet-sind-auch-deine-daten-weg/)
 - [VSHN an der TalosCon 2026: Warum wir noch einmal von vorne angefangen haben](https://www.vshn.ch/blog/vshn-an-der-taloscon-2026-warum-wir-noch-einmal-von-vorne-angefangen-haben/)
-- [Acht Entwickler, acht Einstellungen: wer bei GitHub über das KI-Training entscheidet](https://www.vshn.ch/blog/acht-entwickler-acht-einstellungen-wer-bei-github-ueber-das-ki-training-entscheidet/)
 <!-- GENERAL:END -->
 
 ## Social Media

@@ -42,6 +42,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## VSHN.tv
 
 <!-- VIDEOS:START -->
+- [When the cron doesn&#39;t run: a dead man&#39;s switch](https://www.youtube.com/shorts/TbxI3WUxFRs)
 - [TLS certificates are about to get shorter](https://www.youtube.com/shorts/4X0tba1JYw4)
 - [MDM is like Argo CD for your laptop](https://www.youtube.com/shorts/TJ0JiHPKals)
 - [Lose the majority, lose your writes](https://www.youtube.com/shorts/whrQbWEohbI)
@@ -49,7 +50,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Alps: 434 petaflops, 2,600 Grace Hopper nodes](https://www.youtube.com/shorts/nPdTEbhUnUY)
 - [Deleting a production database, safely](https://www.youtube.com/shorts/99LAc63Wgn4)
 - [Half a year to find out it was the wrong charger](https://www.youtube.com/shorts/Dm83GwoRQQs)
-- [99% accuracy, then it broke](https://www.youtube.com/shorts/fTfgMqXOA44)
 <!-- VIDEOS:END -->
 
 Subscribe to our [<img alt="YouTube" align="left" src="https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://vshn.tv) channel!

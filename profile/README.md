@@ -25,6 +25,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## Blog
 
 <!-- GENERAL:START -->
+- [Agentic Engineering Days 2026: Auch Agents brauchen Plattformen](https://www.vshn.ch/blog/agentic-engineering-days-2026-auch-agents-brauchen-plattformen/)
 - [Warum deine interne Entwicklerplattform immer wieder scheitert](https://www.vshn.ch/blog/warum-deine-interne-entwicklerplattform-immer-wieder-scheitert/)
 - [„Wir betreiben das für dich“ kann zwei verschiedene Dinge heissen](https://www.vshn.ch/blog/wir-betreiben-das-fuer-dich-kann-zwei-verschiedene-dinge-heissen/)
 - [Deine Cloud-Migration steckt nicht wegen der Cloud fest](https://www.vshn.ch/blog/deine-cloud-migration-steckt-nicht-wegen-der-cloud-fest/)
@@ -32,7 +33,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Neue Allianz für digitale Unabhängigkeit: Fünf Schweizer IT-Unternehmen gründen OpenSovereign](https://www.vshn.ch/blog/neue-allianz-fuer-digitale-unabhaengigkeit-fuenf-schweizer-it-unternehmen-gruenden-opensovereign/)
 - [Der wfx-Secret-Stealer in CI: wie er funktioniert, wie du deine Repos prüfst und wie er beim nächsten Mal scheitert](https://www.vshn.ch/blog/der-wfx-secret-stealer-in-ci-wie-er-funktioniert-wie-du-deine-repos-pruefst-und-wie-er-beim-naechsten-mal-scheitert/)
 - [Wenn das Gratis-Angebot endet, sind auch deine Daten weg](https://www.vshn.ch/blog/wenn-das-gratis-angebot-endet-sind-auch-deine-daten-weg/)
-- [VSHN an der TalosCon 2026: Warum wir noch einmal von vorne angefangen haben](https://www.vshn.ch/blog/vshn-an-der-taloscon-2026-warum-wir-noch-einmal-von-vorne-angefangen-haben/)
 <!-- GENERAL:END -->
 
 ## Social Media

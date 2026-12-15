@@ -42,6 +42,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## VSHN.tv
 
 <!-- VIDEOS:START -->
+- [An agent replaced our roadmap with a file name](https://www.youtube.com/shorts/FeOnjBjr9Tk)
 - [Why QuantyKube has zero dependencies](https://www.youtube.com/shorts/KCQ8hBUZiDA)
 - [When the cron doesn&#39;t run: a dead man&#39;s switch](https://www.youtube.com/shorts/TbxI3WUxFRs)
 - [TLS certificates are about to get shorter](https://www.youtube.com/shorts/4X0tba1JYw4)
@@ -49,7 +50,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Lose the majority, lose your writes](https://www.youtube.com/shorts/whrQbWEohbI)
 - [One accidental return in a composition function drops the database](https://www.youtube.com/shorts/xDTRhohrKOE)
 - [Alps: 434 petaflops, 2,600 Grace Hopper nodes](https://www.youtube.com/shorts/nPdTEbhUnUY)
-- [Deleting a production database, safely](https://www.youtube.com/shorts/99LAc63Wgn4)
 <!-- VIDEOS:END -->
 
 Subscribe to our [<img alt="YouTube" align="left" src="https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://vshn.tv) channel!

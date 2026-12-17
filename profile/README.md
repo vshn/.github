@@ -42,6 +42,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## VSHN.tv
 
 <!-- VIDEOS:START -->
+- [The agent isn&#39;t the bottleneck. I am.](https://www.youtube.com/shorts/lNfMzVJDXzc)
 - [Longhorn alone needs 33 pods on four nodes](https://www.youtube.com/shorts/KOvPOjb5G4k)
 - [An agent replaced our roadmap with a file name](https://www.youtube.com/shorts/FeOnjBjr9Tk)
 - [Why QuantyKube has zero dependencies](https://www.youtube.com/shorts/KCQ8hBUZiDA)
@@ -49,7 +50,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [TLS certificates are about to get shorter](https://www.youtube.com/shorts/4X0tba1JYw4)
 - [MDM is like Argo CD for your laptop](https://www.youtube.com/shorts/TJ0JiHPKals)
 - [Lose the majority, lose your writes](https://www.youtube.com/shorts/whrQbWEohbI)
-- [One accidental return in a composition function drops the database](https://www.youtube.com/shorts/xDTRhohrKOE)
 <!-- VIDEOS:END -->
 
 Subscribe to our [<img alt="YouTube" align="left" src="https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://vshn.tv) channel!

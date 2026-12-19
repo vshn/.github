@@ -25,6 +25,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## Blog
 
 <!-- GENERAL:START -->
+- [VSHN Year in Review 2026](https://www.vshn.ch/blog/vshn-year-in-review-2026/)
 - [Souveräne Blaupause für die Verwaltung: Gesundheitsamt Frankfurt setzt auf Red Hat und VSHN](https://www.vshn.ch/blog/souveraene-blaupause-fuer-die-verwaltung-gesundheitsamt-frankfurt-setzt-auf-red-hat-und-vshn/)
 - [Agentic Engineering Days 2026: Auch Agents brauchen Plattformen](https://www.vshn.ch/blog/agentic-engineering-days-2026-auch-agents-brauchen-plattformen/)
 - [Warum deine interne Entwicklerplattform immer wieder scheitert](https://www.vshn.ch/blog/warum-deine-interne-entwicklerplattform-immer-wieder-scheitert/)
@@ -32,7 +33,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Deine Cloud-Migration steckt nicht wegen der Cloud fest](https://www.vshn.ch/blog/deine-cloud-migration-steckt-nicht-wegen-der-cloud-fest/)
 - [DINAcon 2026 Recap: Zwei VSHNeer-Talks und der Launch von OpenSovereign](https://www.vshn.ch/blog/dinacon-2026-recap-zwei-vshneer-talks-und-der-launch-von-opensovereign/)
 - [Neue Allianz für digitale Unabhängigkeit: Fünf Schweizer IT-Unternehmen gründen OpenSovereign](https://www.vshn.ch/blog/neue-allianz-fuer-digitale-unabhaengigkeit-fuenf-schweizer-it-unternehmen-gruenden-opensovereign/)
-- [Der wfx-Secret-Stealer in CI: wie er funktioniert, wie du deine Repos prüfst und wie er beim nächsten Mal scheitert](https://www.vshn.ch/blog/der-wfx-secret-stealer-in-ci-wie-er-funktioniert-wie-du-deine-repos-pruefst-und-wie-er-beim-naechsten-mal-scheitert/)
 <!-- GENERAL:END -->
 
 ## Social Media

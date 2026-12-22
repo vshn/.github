@@ -25,6 +25,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## Blog
 
 <!-- GENERAL:START -->
+- [Das Rechenzentrum deines KI-Anbieters steht in Zürich. Sein Eigentümer nicht.](https://www.vshn.ch/blog/das-rechenzentrum-deines-ki-anbieters-steht-in-zuerich-sein-eigentuemer-nicht/)
 - [VSHN Year in Review 2026](https://www.vshn.ch/blog/vshn-year-in-review-2026/)
 - [Souveräne Blaupause für die Verwaltung: Gesundheitsamt Frankfurt setzt auf Red Hat und VSHN](https://www.vshn.ch/blog/souveraene-blaupause-fuer-die-verwaltung-gesundheitsamt-frankfurt-setzt-auf-red-hat-und-vshn/)
 - [Agentic Engineering Days 2026: Auch Agents brauchen Plattformen](https://www.vshn.ch/blog/agentic-engineering-days-2026-auch-agents-brauchen-plattformen/)
@@ -32,7 +33,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [„Wir betreiben das für dich“ kann zwei verschiedene Dinge heissen](https://www.vshn.ch/blog/wir-betreiben-das-fuer-dich-kann-zwei-verschiedene-dinge-heissen/)
 - [Deine Cloud-Migration steckt nicht wegen der Cloud fest](https://www.vshn.ch/blog/deine-cloud-migration-steckt-nicht-wegen-der-cloud-fest/)
 - [DINAcon 2026 Recap: Zwei VSHNeer-Talks und der Launch von OpenSovereign](https://www.vshn.ch/blog/dinacon-2026-recap-zwei-vshneer-talks-und-der-launch-von-opensovereign/)
-- [Neue Allianz für digitale Unabhängigkeit: Fünf Schweizer IT-Unternehmen gründen OpenSovereign](https://www.vshn.ch/blog/neue-allianz-fuer-digitale-unabhaengigkeit-fuenf-schweizer-it-unternehmen-gruenden-opensovereign/)
 <!-- GENERAL:END -->
 
 ## Social Media

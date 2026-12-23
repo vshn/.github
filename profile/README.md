@@ -42,6 +42,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## VSHN.tv
 
 <!-- VIDEOS:START -->
+- [Why your CI/CD pipeline is the wrong shape](https://www.youtube.com/shorts/ZM3AL0mstyg)
 - [Revoke your developers&#39; cluster access](https://www.youtube.com/shorts/ipxCUns011A)
 - [VSHN Year in Review 2026](https://www.youtube.com/watch?v=mNb_zJ7yc38)
 - [Test the contract, not the phrase](https://www.youtube.com/shorts/Uzjbn7A71PE)
@@ -49,7 +50,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Longhorn alone needs 33 pods on four nodes](https://www.youtube.com/shorts/KOvPOjb5G4k)
 - [An agent replaced our roadmap with a file name](https://www.youtube.com/shorts/FeOnjBjr9Tk)
 - [Why QuantyKube has zero dependencies](https://www.youtube.com/shorts/KCQ8hBUZiDA)
-- [When the cron doesn&#39;t run: a dead man&#39;s switch](https://www.youtube.com/shorts/TbxI3WUxFRs)
 <!-- VIDEOS:END -->
 
 Subscribe to our [<img alt="YouTube" align="left" src="https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://vshn.tv) channel!

@@ -25,6 +25,7 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 ## Blog
 
 <!-- GENERAL:START -->
+- [Frohe Weihnachten und ein gutes neues Jahr](https://www.vshn.ch/blog/frohe-weihnachten-und-ein-gutes-neues-jahr/)
 - [Das Rechenzentrum deines KI-Anbieters steht in Zürich. Sein Eigentümer nicht.](https://www.vshn.ch/blog/das-rechenzentrum-deines-ki-anbieters-steht-in-zuerich-sein-eigentuemer-nicht/)
 - [VSHN Year in Review 2026](https://www.vshn.ch/blog/vshn-year-in-review-2026/)
 - [Souveräne Blaupause für die Verwaltung: Gesundheitsamt Frankfurt setzt auf Red Hat und VSHN](https://www.vshn.ch/blog/souveraene-blaupause-fuer-die-verwaltung-gesundheitsamt-frankfurt-setzt-auf-red-hat-und-vshn/)
@@ -32,7 +33,6 @@ We are experts in DevOps, Cloud Native, Container & Kubernetes.
 - [Warum deine interne Entwicklerplattform immer wieder scheitert](https://www.vshn.ch/blog/warum-deine-interne-entwicklerplattform-immer-wieder-scheitert/)
 - [„Wir betreiben das für dich“ kann zwei verschiedene Dinge heissen](https://www.vshn.ch/blog/wir-betreiben-das-fuer-dich-kann-zwei-verschiedene-dinge-heissen/)
 - [Deine Cloud-Migration steckt nicht wegen der Cloud fest](https://www.vshn.ch/blog/deine-cloud-migration-steckt-nicht-wegen-der-cloud-fest/)
-- [DINAcon 2026 Recap: Zwei VSHNeer-Talks und der Launch von OpenSovereign](https://www.vshn.ch/blog/dinacon-2026-recap-zwei-vshneer-talks-und-der-launch-von-opensovereign/)
 <!-- GENERAL:END -->
 
 ## Social Media
